@@ -1,0 +1,16 @@
+{
+  "name": "stained-pages",
+  "owner": {
+    "name": "Lee Hopper"
+  },
+  "metadata": {
+    "description": "Ask your agent what to cook and get sent to a page in a cookbook you own."
+  },
+  "plugins": [
+    {
+      "name": "stained-pages",
+      "source": "./",
+      "description": "Finds dishes in the cookbooks you own, opens the page, and adds books from photos or a phone video."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "stained-pages",
+  "description": "Ask your agent what to cook and get sent to a page in a cookbook you own.",
+  "author": {
+    "name": "Lee Hopper",
+    "url": "https://github.com/leehopper"
+  },
+  "repository": "https://github.com/leehopper/stained-pages",
+  "license": "Apache-2.0"
+}
