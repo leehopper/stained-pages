@@ -40,7 +40,7 @@ hermes skills install leehopper/stained-pages/skills/cookbooks
 Codex and other agents, with the [GitHub CLI](https://cli.github.com):
 
 ```
-gh skill install leehopper/stained-pages cookbooks
+gh skill install leehopper/stained-pages cookbooks --scope user
 ```
 
 Your shelf goes in `~/cookbooks`. To keep it somewhere else, tell your agent where. In Hermes that is a setting: `hermes config set skills.config.cookbooks.path ~/somewhere/else`.
