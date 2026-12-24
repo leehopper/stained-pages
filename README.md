@@ -97,6 +97,6 @@ This is for a household and the cookbooks it owns. The pictures and text of the 
 
 ## Who made this
 
-I'm [Lee Hopper](https://github.com/leehopper). I built it for my own kitchen, where my family's agents use it. Issues and pull requests are welcome.
+I'm [Lee Hopper](https://github.com/leehopper). I built it for my own kitchen. Issues and pull requests are welcome.
 
 [Apache-2.0](LICENSE), for the skill, the script and the example book.
