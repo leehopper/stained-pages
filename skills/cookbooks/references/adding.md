@@ -11,7 +11,7 @@ A book can go in three ways, and each builds on the last. Every book is worth it
 Tell them only what fits what they are doing:
 
 - Photos: the whole spread flat in the frame, sharp, with the light from one side so it does not shine off the page. One photo a page when the print is tiny.
-- Video: 4K, straight down with the book filling the frame sideways, and a lamp or window to one side. The phone can be in one hand or on a stand. Each spread lies still for about two seconds, and the hand that holds it down comes off the print for a moment of that. If they lose their place, going back a page does no harm.
+- Video: 4K, straight down, and a lamp or window to one side. The phone is turned sideways, so that the open book, print the right way up, nearly fills the frame, with its four corners and both page numbers inside the picture. It can be in one hand or on a stand. Each spread lies still for about two seconds, held down by the blank margin, clear of the page number, or with the hand off the print for a moment of that. Two leaves that turn together are easy to miss, so a glance at the page numbers now and then helps. If they lose their place, going back a page does no harm.
 - Where to put it: the folder the shelf's `README.md` names. If it names none, ask where they can leave a big file for you, and write the answer there. A photo or two can come in the chat, sent as a file so it keeps its size. A video is usually too big for the chat.
 
 A shelf photo gets a folder with an `about.md` for every spine you can read. Ask about the ones you cannot, all in one message.
@@ -56,7 +56,7 @@ It cuts each still at the fold. If a page has lost its edge or carries a wide st
 
 It reports pages missing between the first and the last, numbers that clash, and a sheet of the pages with little text. Go back to the still for a clash. If a page replaced one that was in the book already, look at both and keep the better. Look at the sheet: a photo of food is fine, a page of print that came out blank or washed out is a bad shot and counts as missing.
 
-The sheet does not show a finger over a line. Look through the recipe pages of a filmed book for one, a few pages at a time, and ask your picture tool which lines it cannot read in full. For a line that matters, such as an amount, ask for one photo of that page.
+The sheet does not show a finger over a line, or a page whose last lines fell outside the picture. Look at every recipe page of a filmed book for both, four pages to a sheet, and ask your picture tool which lines it cannot read in full, covered and cut-off ones included. Comparing the page's text with the rest of the film does not replace this: a line that lost only a few words can still match. The film often shows the line at another moment. The script has no command for that, so save the frame yourself, with `ffmpeg` or a few lines of Swift. File it from a new work folder, with `x` for the page beside it so a good picture is not replaced, and look at the page again. If no moment shows a line that matters, such as an amount or a step, ask for one photo of that page.
 
 Photos can go in from any computer. Without that Mac, save each page as `pages/0137.jpg` yourself, a two-page photo as its two pages, and write the words you read in the picture to `pages/0137.txt`. That is fine for an index and a few recipes. A video has to wait for a Mac.
 
