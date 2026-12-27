@@ -63,9 +63,9 @@ Do the index for every book. Save the video for the few you cook from most.
 
 ## Filming a whole book
 
-Film in 4K from straight above, with a lamp or a window off to one side. Let the book nearly fill the frame, but keep its four corners and both page numbers in the picture. Turn a page about every two seconds. Hold the page by its blank margin, or let your hand lift off the print for a moment. The phone can be in your other hand.
+Film in 4K from straight above, with a lamp or a window off to one side. Let the book nearly fill the frame, but keep its four corners and both page numbers in the picture. Turn a page about every two seconds. Hold the page by its blank margin, clear of the page number, or let your hand lift off the print for a moment. The phone can be in your other hand.
 
-The script finds the moment each page is clearest, cuts the spreads at the fold and files every page under its printed number. My 430-page bread book took about 16 minutes to film, holding the phone. A Mac mini turned the film into pages in a little over 4 minutes, and none were missing. A few had some words hidden by glare or a hand, and the agent asks for a photo of a page like that.
+The script finds the moment each page is clearest, cuts the spreads at the fold and files every page under its printed number. My 430-page bread book took about 16 minutes to film, holding the phone. A Mac mini turned the film into pages in a little over 4 minutes, and none were missing. A few had some words hidden by glare or a hand. For a page like that, the agent looks for a clearer moment in the film, and asks for a photo when there is none.
 
 That is the one real book filmed so far. Yours may need a few more photos than mine did.
 
