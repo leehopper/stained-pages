@@ -67,7 +67,7 @@ Film in 4K from straight above, with a lamp or a window off to one side. Let the
 
 The script finds the moment each page is clearest, cuts the spreads at the fold and files every page under its printed number. My 430-page bread book took about 16 minutes to film, holding the phone. A Mac mini turned the film into pages in a little over 4 minutes, and none were missing. A few had some words hidden by glare or a hand. For a page like that, the agent looks for a clearer moment in the film, and asks for a photo when there is none.
 
-That is the one real book filmed so far. Yours may need a few more photos than mine did.
+Three real books have been filmed so far. Yours may need a few more photos than mine did.
 
 ## How it works
 
