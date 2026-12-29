@@ -76,6 +76,7 @@ Three real books have been filmed so far. Yours may need a few more photos than 
   supper-at-number-nine/
     about.md        title, author, whose it is, what is missing
     index.md        the printed index, one entry a line
+    guide.md        the pages that teach, in a book with every page
     pages/
       0013.jpg      the picture of page 13
       0013.txt      its text, for searching
