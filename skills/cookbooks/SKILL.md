@@ -43,7 +43,7 @@ Books teach as well as give recipes. For a method, a swap, a tool or a problem, 
 
     grep -riE "wet dough|sticky dough" . --include=guide.md
 
-In a book without a `guide.md`, search the index and the page text for it. When someone is planning a meal, make the same search, guides first, and share one point from it if it would help.
+When the guides don't answer it, or a book has none, search the index and the page text. When someone is planning a meal, make the same search, guides first, and share one point from it if it would help.
 
 For what is on the shelf, read the `about.md` files.
 
@@ -62,6 +62,7 @@ The books belong to their authors. Their recipes and page pictures stay with the
 ## Changing the shelf
 
 - Adding a book, more pages, or a page that was missing: follow `references/adding.md`.
+- A book with every page and no `guide.md`: offer to write one, as step 4 of `references/adding.md` says.
 - A wrong entry: look at the kept picture of that index page, fix the line in `index.md`, and tell them what it says now.
 - A second copy of a book that is in: name both owners in `about.md`.
 - Another edition: its own folder with the year in the name, because the page numbers differ. When a page does not hold what the index says it does, check the edition.

@@ -97,6 +97,6 @@ Read the page text of the whole book for them, a part at a time in a long one. T
 - With every page in, check each index entry against the text of the page it names, with a short script. Look by eye at the ones that do not match. Several near each other mean pages filed under the wrong numbers.
 - An index that matches another edition's page for page may be photos of that other copy. Ask before you write it.
 
-Then ask once, in one message, for everything that is missing or unreadable, by page number. The book is usable meanwhile: write those pages on the `missing:` line and put them in when they come. A filmed book is `every page` even while a few are missing.
+Then ask once, in one message, for everything that is missing or unreadable, by page number. The book is usable meanwhile: write those pages on the `missing:` line and put them in when they come, with a line in `guide.md` for one that teaches. A filmed book is `every page` even while a few are missing.
 
 Set `status` and `read`, commit if the shelf is in a private git repo, and remove the work folder. Tell them the book is in, from which page to which, and one or two dishes in it that suit them. Leave the video where they put it and say it can go once they are happy with the book.
