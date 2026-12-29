@@ -1,6 +1,6 @@
 ---
 name: cookbooks
-description: Gets people cooking from the cookbooks they own. Finds which of their books has a dish and on what page, opens the recipe from a picture of the page, and looks after the shelf. Load it when someone asks what to cook, to search their books for a dish or an ingredient, to open a recipe from one, and when they send a photo, scan or video of a cookbook or want a book added, fixed, listed or removed.
+description: Gets people cooking from the cookbooks they own. Finds which of their books has a dish and on what page, opens the recipe from a picture of the page, and looks after the shelf. Load it when someone asks what to cook, to search their books for a dish, an ingredient, a swap or a technique, to open a recipe from one, and when they send a photo, scan or video of a cookbook or want a book added, fixed, listed or removed.
 license: Apache-2.0
 compatibility: Needs an agent that can run shell commands and look at pictures. The page reader, which videos and PDFs need, runs on macOS 26 or later with Apple's command line tools.
 metadata:
@@ -22,6 +22,7 @@ Each cookbook has a folder of its own there:
 
 - `about.md`: title, author, edition, whose it is, which pages are missing, and `status`: `listed` (they own it), `index` (its index has been read) or `every page` (the whole book has).
 - `index.md`: a line for each entry in the printed index, as `Heading > entry | page`.
+- `guide.md`, in a book with every page: a line for each page that teaches, as `Topic > what it covers | page`. These are the pages on ingredients, swaps, techniques, base recipes, menus and tools.
 - `pages/`: `0137.jpg` is the picture of page 137 and `0137.txt` its text. A book with every page has them all. Any other book has its index pages and the pages someone has sent.
 
 ## Finding something
@@ -38,7 +39,11 @@ The two do not cover the same books, so when you answer from page text, say whic
 
 When they ask what to make, offer the few that suit them, each with its book, its page and why it fits, and leave the cooking to the book. Read the recipe out when they ask for it or need it: for a grocery list, a change of size, a question at the stove, or when the book is not at hand.
 
-Some books teach as well as give recipes, so search the shelf the same way for a method, a tool or a problem, such as how to fold a wet dough or why a crust stays pale.
+Books teach as well as give recipes. For a method, a swap, a tool or a problem, such as how to fold a wet dough or why a crust stays pale, search the guide pages, then open the page:
+
+    grep -riE "wet dough|sticky dough" . --include=guide.md
+
+In a book without a `guide.md`, search the index and the page text for it. When someone is planning a meal, make the same search, guides first, and share one point from it if it would help.
 
 For what is on the shelf, read the `about.md` files.
 

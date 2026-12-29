@@ -76,7 +76,21 @@ Read it from the page pictures, never from the `.txt` files, one picture at a ti
 
 A book with no index goes in from its table of contents.
 
-## 4. Before you say it is in
+## 4. The pages that teach
+
+For a book with every page, write `guide.md` beside the index:
+
+    Techniques > Keep a pie crust from going soggy: hot sheet pan, egg wash, when to cover the rim | 31-33
+    Swaps > Use yogurt thinned with milk in place of buttermilk | 48
+
+Read the page text of the whole book for them, a part at a time in a long one. They are the pages, notes and headnotes that help beyond their own recipe. The topics are Ingredients, Swaps, Techniques, Base recipes, Menus, Tools, Drinks and Author's rules.
+
+- Say in your own words what a cook gets from the page, with the words someone would search for. Give no amounts, since those come from the picture.
+- One line covers neighboring pages on one subject. Leave out a page that only tells a story, and a recipe that nothing else builds on.
+- Then check each line against the page it names. A first draft often has a page or a detail wrong.
+- Look at the pictures of these pages for covered and cut-off lines, the way step 2 does for recipe pages.
+
+## 5. Before you say it is in
 
 - An index runs in alphabetical order. A jump means a page, a column or a photo was missed, and one that stops well before Z may have lost its last page. The script cannot tell you about a page after the last one it filed.
 - Every page number fits the book. One far outside the rest is a misread.
